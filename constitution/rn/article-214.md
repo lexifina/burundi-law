@@ -4,4 +4,4 @@ Urwego rw’ubutungane rurangura amabanga yarwo ataho ruhengamiye, rurishira ruk
 
 Mu kurangura amabanga ajejwe, umucamanza yisunga Ibwirizwa Shingiro n’amabwirizwa gusa.
 
-Umukuru w’Igihugu ni we nkinzo y’ubwigenge bw’abacamanza, abifashwamwo n’Inama Nkuru y’ Ubucamanza.
+Umukuru w’Igihugu ni we nkinzo y’ubwigenge bw’abacamanza, abifashwamwo n’Inama Nkuru y’Ubucamanza.

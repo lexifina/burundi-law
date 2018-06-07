@@ -1,4 +1,4 @@
-# Itegeko Nshingiro rya Repuburika y’Uburundi ryo ku wa 7 Ruheshi 2018
+# Ibwirizwa Shingiro rya Repuburika y’Uburundi ryo ku wa 7 Ruheshi 2018
 
 Ryemejwe mu matora yo ku wa 17 Rusama 2018, ritangajwe ku wa 7 Ruheshi 2018
 
@@ -24,9 +24,11 @@ Tuzirikanye ivyo dutegerejwe imbere y’Imana ;
 
 Tuzirikanye ivyo dutegerejwe imbere y’abariho n’abazovuka ;
 
-Twongeye kwiyemeza gushira imbere amahoro, ugusubiza hamwe n’ubumwe bw’abarundi hisunzwe amasezerano y’i Arusha yerekeye kugarukana amahoro n’ukunywanisha abarundi yashizweko umukono kw’ igenekerezo rya 28 Myandagaro 2000 hamwe n’Amasezerano yo guhagarika intambara ;
+Twongeye kwiyemeza gushira imbere amahoro, ugusubiza hamwe n’ubumwe bw’Abarundi hisunzwe amasezerano y’i Arusha yerekeye kugarukana amahoro n’ukunywanisha Abarundi yashizweko umukono kw’ igenekerezo rya 28 Myandagaro 2000 hamwe n’Amasezerano yo guhagarika intambara ;
 
-Kuberako twemeza ishaka Uburundi bufise ryo kwubaha n’ukwubahiriza Amasezerano agenga Umuryango w’ ibihugu bigize Afrika yo mu Buseruko (EAC) ; Twongeye kwemeza ishaka rikomeye dufise ryo kurwanira ubwigenge no kwikukira mu vya poritike n’ubutunzi bw’igihugu cacu ;
+Kuberako twemeza ishaka Uburundi bufise ryo kwubaha n’ukwubahiriza Amasezerano agenga Umuryango w’ ibihugu bigize Afrika yo mu Buseruko (EAC) ;
+
+Twongeye kwemeza ishaka rikomeye dufise ryo kurwanira ubwigenge no kwikukira mu vya poritike n’ubutunzi bw’igihugu cacu ;
 
 Twihweje akamaro ko gutsimbataza intwaro irama no guteza imbere ubutunzi, imibano n’ukubungabunga imico kama y’igihugu cacu ;
 
@@ -48,6 +50,6 @@ Twishimikije ishaka dufise ry’ukwubaha n’ukwubahiriza Ibwirizwa Shingiro ham
 
 Twihweje ko amatora ari bwo buryo bwonyene abenegihugu bakoresha mu kwitorera ababarongora ;
 
-Twiyamirije twivuye inyuma uburyo ubwo ari bwo bwose bwokoreshwa mu gushikira ubutegetsi bidaciye mu matora; TWEMEJE KU MUGARAGARO IRI BWIRIZWA SHINGIRO ARI NA RYO BWIRIZWA RIKURU RYA REPUBLIKA Y’UBURUNDI.
+Twiyamirije twivuye inyuma uburyo ubwo ari bwo bwose bwokoreshwa mu gushikira ubutegetsi bidaciye mu matora;
 
 TWEMEJE KU MUGARAGARO IRI BWIRIZWA SHINGIRO ARI NA RYO BWIRIZWA RIKURU RYA REPUBURIKA Y’UBURUNDI.
