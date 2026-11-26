@@ -1,3 +1,31 @@
+# Reproducing burundi-law
+
+## Law text from the Bulletin Officiel du Burundi (build of 26 November 2026 onwards)
+
+- Source: the BOB issue PDFs on https://amategeko.gov.bi (Ministry of Justice). The list of issues comes from the portal's RSS feed (`/feed/?post_type=bob`); each issue's PDF from its attachment page.
+- Text: the PDF text layer read with PyMuPDF. An issue is used only when its PDF is born-digital (made by Word, FrameMaker, Distiller and the like, with no full-page scan image); issues whose only text is the publisher's OCR (Paper Capture, scanner metadata or full-page images) are held. No OCR is run by us.
+- Split: each act starts at an upper-case heading `<KIND> N°<number> DU <date>`; the title is the upper-case lines after it; articles start at `Article N` / `Art. N`; text before the first article is `preambule.md`. Lines of the printed columns are joined into paragraphs. The issue's table of contents and its *Divers* part are left out.
+- Paths: see STRUCTURE.md. Commits: one per act, 12:00 Africa/Bujumbura on the act's date (UTC+2).
+- Status at this write: 48 PDFs parsed, 554 acts committed (ordonnance ministerielle: 294, decret: 152, ordonnance: 68, loi: 24, ordonnance ministerielle conjointe: 15, decision: 1), 10 held.
+
+### Held
+
+| Reason | Acts |
+| --- | ---: |
+| date not read | 8 |
+| no text | 2 |
+
+- "date not read": the heading's date could not be read, is impossible, or is more than three years from the issue's year (usually an earlier act quoted or annexed inside a later one).
+- "no text": a heading with no article and almost no text after it (often the act is printed only in Kirundi, or the heading is a cross-reference).
+
+BOB issues held because their only text is the publisher's OCR (0):
+
+(none yet)
+
+## What AI did and did not do
+
+The code that builds this repository was written with AI tools. No model output is used as legal text.
+
 # How this repository was made (Burundi)
 
 This file is written by the build on 2026-10-30, the day the source data was retrieved.
@@ -66,8 +94,6 @@ No second build of this corpus has been compared yet.
 - UN Treaty Collection: 48 multilateral treaties deposited with the UN Secretary-General, with the state's signature, ratification, accession, succession, acceptance or approval dates. Facts only; one version per action date, with the first version credited to the action. Treaties outside the 78 status pages read are not listed.
 
 ## What AI did and did not do
-
-The code that builds this repository was written with AI tools. No model output is used as legal text.
 
 Every word of law in this repository comes from the official sources above.
 
