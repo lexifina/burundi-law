@@ -56,7 +56,7 @@ repository).
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction. No model wrote, translated or corrected legal text, and no model runs at build time.
+The scripts that read the sources and build this repository were written by an AI model under Lexifina's direction. No model wrote, translated or corrected legal text, and no model runs at build time.
 
 ## Earlier build
 # How this repository was made (Burundi)
@@ -128,7 +128,7 @@ No second build of this corpus has been compared yet.
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
+The scripts that read the sources and build this repository were written by an AI model under Lexifina's direction.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
